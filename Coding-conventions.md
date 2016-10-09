@@ -1,0 +1,1 @@
+* CamelCase for classes and methods, camelCase for variables
