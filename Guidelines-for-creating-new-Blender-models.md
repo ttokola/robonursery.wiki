@@ -9,7 +9,7 @@ General guidelines for model creation:
 
 Unity supports Blender model importing out of the box, but there are a few caveats:
 
-1. Model appears rotated in the inspector.
+1. Model appears correctly oriented, but rotation is non-zero in the inspector.
 2. The whole Blender file is imported as a single object, separating models from the imported object breaks prefab connection.
 3. Cycles textures cannot be imported without baking and applying them as an image texture.
 
