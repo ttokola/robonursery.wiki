@@ -3,7 +3,7 @@
 
 General guidelines for model creation:
 - Models should have a scale of 1x1x1. In object mode, press Ctrl+A and select "Scale" to set the current scale to 1x1x1. The scaling is important due to the fact that some vector-based properties in Unity are dependent on the object scale.
-- Models should be correctly oriented in Blender with the rotation in object mode being 90 around the X axis (read below why this is the case) and 0 around the Y a Z axes.
+- Models should be correctly oriented in Blender with the rotation in the transform pane reading 0 for all axes.
 
 ***
 
