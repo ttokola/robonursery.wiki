@@ -6,9 +6,9 @@ Additionally, more higher-level **routines (ADD LINK)** can be used to perform m
 
 The return codes of primitive functions and routines (both referred to as **actions** for the duration of this section) should follow these basic guidelines:
 
-0. Action completed successfully
-1. Action in progress
-2. Cannot execute action or action timed out
-3+. Depends on action
+* 0: Action completed successfully
+* 1: Action in progress
+* 2: Cannot execute action or action timed out
+* 3+: Depends on action
 
 Refer to function listing for more specific return code description.
