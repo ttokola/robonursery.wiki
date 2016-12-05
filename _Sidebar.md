@@ -4,11 +4,11 @@
     1. [[Robot properties]]
     2. [[Robot control]]
         1. Primitive functions
-            1. Movement controls
-            2. Arm controls
-            3. Facial controls
-            4. Head tracking
-        2. Routines
+            1. [[Movement controls]]
+            2. [[Arm controls]]
+            3. [[Facial controls]]
+            4. [[Head tracking]]
+        2. [[Routines]]
     3. Sequencing robot actions
     4. Environment
 4. Extending the project
