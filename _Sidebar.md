@@ -5,4 +5,3 @@
     2. Robot control
         1. Movement controls
         2. Arm controls
-4. Misc
