@@ -10,4 +10,7 @@
         5. Routines
     3. Sequencing robot actions
     4. Environment
-4. Adding new assets
+4. Extending the project
+    1. Adding new assets
+    2. Creating new control functions
+    3. Guidelines for new routines
