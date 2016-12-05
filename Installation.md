@@ -4,5 +4,5 @@ Required programs
 * Git
 
 Installation
-* Clone the master branch using git
-* Open project in Unity
+1. Clone the master branch using git
+2. Open project in Unity
