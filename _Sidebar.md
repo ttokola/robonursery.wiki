@@ -13,5 +13,6 @@
     4. Environment
 4. Extending the project
     1. Adding new assets
+        1. Importing models from blender
     2. Creating new control functions
     3. Guidelines for new routines
