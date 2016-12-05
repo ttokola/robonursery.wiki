@@ -2,7 +2,7 @@
 2. [[Installation]]
 3. Usage
     1. [[Robot properties]]
-    2. Robot control
+    2. [[Robot control]]
         1. Movement controls
         2. Arm controls
         3. Facial controls
