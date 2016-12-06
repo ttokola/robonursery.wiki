@@ -3,7 +3,7 @@
 3. Usage
     1. [[Robot properties]]
     2. [[Robot control]]
-        1. Primitive functions
+        1. Control functions
             1. [[Movement controls]]
             2. [[Arm controls]]
             3. [[Facial controls]]
