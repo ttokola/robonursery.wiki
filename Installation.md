@@ -5,5 +5,5 @@ Required programs
 
 Installation
 
-1. Clone the master branch using git
-2. Open project in Unity
+1. Clone the master branch using git. The master branch itself is a self-contained Unity project.
+2. Open project in Unity.
