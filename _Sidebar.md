@@ -9,9 +9,9 @@
             3. [[Facial controls]]
             4. [[Head tracking]]
         2. [[Sound]]
-        2. [[Routines]]
-    3. Sequencing robot actions
-    4. Environment
+        3. [[Routines]]
+    3. [[Sequencing robot actions|Sequencing]]
+    4. [[Environment]]
 4. Extending the project
     1. Adding new assets
         1. [[Importing models from Blender]]
