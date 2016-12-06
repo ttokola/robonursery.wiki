@@ -8,6 +8,7 @@
             2. [[Arm controls]]
             3. [[Facial controls]]
             4. [[Head tracking]]
+        2. [[Sound]]
         2. [[Routines]]
     3. Sequencing robot actions
     4. Environment
