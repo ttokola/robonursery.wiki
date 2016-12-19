@@ -41,6 +41,5 @@ Contains scripts for routines which implement control functions to complete more
 Contains a examples of sequencing multiple robot actions, and also a template for new sequences. Remember to change the class name appropriately if copying the template.
 * **versio0001**  
 Files specific to the scene, name might change in the future.
-
-**versio0001.unity**
+**versio0001.unity**  
 The main scene file for the project, name might change in the future.
