@@ -20,4 +20,5 @@
         * [[Using unity primitives]]
     2. [[Guidelines for new controls functions and routines]]
     3. [[Coding conventions]]
-5. [[Further development and commentary]]
+5. [[Branches]]
+6. [[Further development and commentary]]
