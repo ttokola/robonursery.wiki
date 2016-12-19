@@ -17,4 +17,4 @@ Further, the Assets directory contains the following subdirectories:
 * **Fonts**
     * Various fonts usable within the project
 * **Models**  
-Contains ll the character and environment models used in the project. Currently, Blender is used for model creation.
+Contains all the character and environment models used in the project. Currently, Blender is used for model creation.
