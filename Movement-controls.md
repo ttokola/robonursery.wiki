@@ -1,1 +1,1 @@
-[MovementControls.cs](master/Assets/Scripts/Bot/MovementControls.cs)
+[MovementControls.cs](Assets/Scripts/Bot/MovementControls.cs)
