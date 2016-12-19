@@ -25,6 +25,6 @@ Contains the **Unity** materials used within the project. A Unity material will 
     * **Textures**  
 Contains texture bitmaps used in either or both, Blender or Unity. Refer to LINK for further instructions how to deal with textures and Blender importing
     * **Prefabs**  
-https://docs.unity3d.com/Manual/Prefabs.html
+https://docs.unity3d.com/Manual/Prefabs.html  
 Contains any prefabs of which multiple copies might be required for the simulation.  
 Currently, the prefabs consist of two different robot types - the LilBot and NannyBot.
