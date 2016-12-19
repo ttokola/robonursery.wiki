@@ -6,8 +6,9 @@
         1. Control functions
             1. [[Movement controls]]
             2. [[Arm controls]]
-            3. [[Facial controls]]
-            4. [[Head tracking]]
+            3. [[Ball joint]]
+            4. [[Facial controls]]
+            5. [[Head tracking]]
         2. [[Sound]]
         3. [[Routines]]
     3. [[Sequencing robot actions|Sequencing]]
