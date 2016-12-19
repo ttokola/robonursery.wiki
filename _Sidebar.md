@@ -10,6 +10,9 @@
             4. [[Facial controls and head tracking]]
         2. [[Sound]]
         3. [[Routines]]
+            * [[Fall and Rise]]
+            * [[Load battery]]
+            * [[Pick up object]]
     3. [[Sequencing robot actions|Sequencing]]
     4. [[Environment]]
 4. Extending the project
