@@ -30,3 +30,10 @@ Contains any prefabs of which multiple copies might be required for the simulati
 Currently, the prefabs consist of two different robot types - the LilBot and NannyBot.
 * **Scripts**  
 Contains the various scripts which control the robots and the environment. For futher information, refer to the top-level comment and individual method descriptions included in the script files.
+    * **Bot**  
+Contains scripts specific to the robot.  
+Root directory contains control functions for the robot.
+        * **Routines**  
+Contains scripts for routines which implement control functions to complete more specific and complex tasks.
+        * **SequenceExamples**  
+Contains a examples of sequencing multiple robot actions, and also a template for new sequences. Remember to change the class name appropriately if copying the template.
