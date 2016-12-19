@@ -2,7 +2,7 @@ A Unity scene can have one active Audio Listener component. The active Audio Lis
 
 The bots have audio sources in the following components:
 ###Body  
-* Low Charge. Played once by the Battery script when the battery depletes to a designated charge.
+* Low Charge. Played once by the Battery script when the battery depletes to a designated level.
 * Empty Battery. Played once by the Battery script when the battery is completely drained.
 * Full Charge. Played once by the Battery script when the battery is filled to maximum charge.
 
