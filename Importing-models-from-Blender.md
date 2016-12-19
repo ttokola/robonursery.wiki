@@ -4,6 +4,9 @@
 General guidelines for model creation:
 - Models should have a scale of 1x1x1. In object mode, press Ctrl+A and select "Scale" to set the current scale to 1x1x1. The scaling is important due to the fact that some vector-based properties in Unity are dependent on the object scale.
 - Models should be correctly oriented in Blender with the rotation in the transform pane reading 0 for all axes.
+- Blender and Unity use different coordinate systems, so your object may appear correctly oriented, but with 90 degree rotations in Unity. See [[this|http://answers.unity3d.com/questions/319802/rotation-when-importing-from-blender.html]] discussion for details, and for a semi-automated fix, the script found [[here|https://forum.unity3d.com/threads/blender-unity-rotation-fix.181870/]] can be used.
+
+The above points are unimportant for static models e.g. the enviroment, floors, ground etc. where we don't care about the scaling and rotation of the objects.
 
 ***
 
