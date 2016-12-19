@@ -10,7 +10,7 @@ Example of setting the arm angles upwards (shorthand position)
 ```csharp
 public class MyScript : MonoBehaviour
 {
-    // Drag the movement controls onto the script through the inspector
+    // Drag the arm controls onto the script through the inspector
     public ArmControls armControls;
 
     void FixedUpdate ()
