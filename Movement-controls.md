@@ -1,1 +1,1 @@
-[MovementControls.cs](../blob/master/Assets/Scripts/Bot/MovementControls.cs)
+Related script: [MovementControls.cs](../blob/master/Assets/Scripts/Bot/MovementControls.cs)
