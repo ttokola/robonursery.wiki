@@ -22,4 +22,4 @@ public class MyScript : MonoBehaviour
 
 The routine should be continuously called on each FixedUpdate().
 
-Refer to the related script for full listing of movement functions and their usage.
+Refer to the related script for full listing of the functions of this routine, and their usage.
