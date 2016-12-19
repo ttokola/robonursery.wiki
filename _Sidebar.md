@@ -16,6 +16,7 @@
     3. [[Sequencing robot actions|Sequencing]]
 4. Extending the project
     1. Adding new assets
-        1. [[Importing models from Blender]]
+        * [[Importing models from Blender]]
+        * [[Using unity primitives]]
     2. Creating new control functions
     3. Guidelines for new routines
