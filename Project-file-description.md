@@ -28,3 +28,5 @@ Contains texture bitmaps used in either or both, Blender or Unity. Refer to LINK
 https://docs.unity3d.com/Manual/Prefabs.html  
 Contains any prefabs of which multiple copies might be required for the simulation.  
 Currently, the prefabs consist of two different robot types - the LilBot and NannyBot.
+    * **Scripts**  
+Contains the various scripts which control the robots and the environment. For futher information, refer to the top-level comment and individual method descriptions included in the script files.
