@@ -10,11 +10,11 @@ The root directory contains the following directories:
 Rest of the files in the root directory are files internal to Unity, with the exception of .gitignore, which will handle files ignored by git, and README.md, which is the readme shown in the main project page in GitHub.
 
 Further, the Assets directory contains the following subdirectories:
-* Audio
+* **Audio**
     * Contains the necessary audio files used in the project
-* Editor
+* **Editor**
     * Files internal to Unity
-* Fonts
+* **Fonts**
     * Various fonts usable within the project
-* Models  
+* **Models  **
 All the character and environment models used in the project. Currently, Blender is used for model creation.
