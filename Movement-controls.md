@@ -3,6 +3,7 @@ Related script: [MovementControls.cs](../blob/master/Assets/Scripts/Bot/Movement
 Movement controls are the basic controls used to move the robot around the environment. The bot can be driven towards a coordinate, or turned towards a coordinate. A coordinate can be a plain Vector3 containing the x and z coordinates (y is ignored). A coordinate can also be given in the form of transform. In this case, the coordinate is inferred from the location of the transform.
 
 Example of driving towards the position x=5, y=0 (ignored), z=6:
-
-`public MovementControls movementControls;  // Drag the movement controls onto the script through the inspector`
-`movementControls.DriveTo(new Vector3(5, 0, 6))`
+```
+public MovementControls movementControls;  // Drag the movement controls onto the script through the inspector`
+movementControls.DriveTo(new Vector3(5, 0, 6))
+```
