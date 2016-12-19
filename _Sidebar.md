@@ -18,5 +18,5 @@
     1. Adding new assets
         * [[Importing models from Blender]]
         * [[Using unity primitives]]
-    2. Creating new control functions
-    3. Guidelines for new routines
+    2. [[Guidelines for new controls functions and routines]]
+    3. [[Coding conventions]]
