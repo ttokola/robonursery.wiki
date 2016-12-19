@@ -23,6 +23,7 @@ public class MyScript : MonoBehaviour
     void Start ()  // No need to call on each FixedUpdate()
     {
         faceControls.SetMouth("smiling");
+        faceControls.SetEyebrowAngle("neutral");
         headTracking.target = myTarget;
     }
 }
