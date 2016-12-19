@@ -4,7 +4,7 @@ Related scripts:
 
 Face controls are used to change the mouth expression of the robot, and the angle of the eyebrows of the robot. The mouth expressions are implemented using textures, so additional textures have to be created for new expressions.
 
-Eyebrow angles are changed simply by rotating the eye brows around the z-axis.
+Eyebrow angles are changed simply by rotating the eyebrows around their z-axes.
 
 Head can be tracked towards a transform by changing the target of the head tracking script. The maximum vertical and horizontal angle of the head can be limited via the public variables of the script, visible from the inspector.
 
