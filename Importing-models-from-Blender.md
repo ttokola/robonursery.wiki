@@ -15,4 +15,4 @@ Unity supports Blender model importing out of the box, but there are a few cavea
 Recommended remedies for the above quirks are as follows:
 
 1. For easier asset sharing and to maintain proportions between objects, create all new models into the main MODELS.blend file. When importing a model into Unity, copy the "Empty.blend", open it in Blender, press Ctrl+Alt+O or select "Link" from the File menu, and select your model from the main MODELS.blend file. Back in Unity, import your model from this new file instead of the main MODELS.blend file.
-2. Unity does not support algorithmic Cycles textures. Instead, the textures need to be baked into the model as image textures. A quick intro into baking can be found here: http://blender.stackexchange.com/questions/15510/possible-to-bake-texture-to-new-uv-map
+2. Unity does not support algorithmic Cycles textures. Instead, if you are using procedural textures, they need to be baked into the model as image textures. A quick intro into baking can be found here: http://blender.stackexchange.com/questions/15510/possible-to-bake-texture-to-new-uv-map
