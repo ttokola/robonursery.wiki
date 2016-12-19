@@ -10,7 +10,7 @@ Head can be tracked towards a transform by changing the target of the head track
 
 Facial expressions and head tracking are permant, i.e. it is sufficient to call them once through FixedUpdate() per facial expression/head tracking target.
 
-Example changing expression and setting head trackingÖ
+Example changing expression and setting head tracking:
 ```csharp
 public class MyScript : MonoBehaviour
 {
