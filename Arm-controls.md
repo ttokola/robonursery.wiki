@@ -4,7 +4,7 @@ Arm controls are used to move the arms towards a given angle. A ball joint is us
 
 Currently, arms can be only moved towards a static angle, but you can sequence multiple arm movements to achieve expressions such as waving.
 
-You can also add shorthands for commonly used angles to avoid using long function calls with many magic numbers, see the main script for instructions.
+You can also add shorthands for commonly used angles to avoid using long function calls with many magic numbers, see the related script for instructions.
 
 Example of setting the arm angles upwards (shorthand position)
 ```csharp
