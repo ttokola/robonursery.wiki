@@ -2,7 +2,7 @@ Related script: [FallAndRise.cs](../blob/master/Assets/Scripts/Bot/Routines/Fall
 
 This routine will disable rotation locks from the bot, causing it to eventually fall down. It will then attempt to move back up using arms.
 
-This routine might fail if the balljoint force parameters are tuned too low.
+This routine might fail if the ball joint force parameters are tuned too low.
 
 No other routine or control function should be called while executing this routine.
 
