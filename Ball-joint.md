@@ -4,4 +4,4 @@ Ball joint is an implementation of arm movement using a [PID controller](https:/
 
 The SetAngle function of the ball joint should not be called directly from custom sequence scripts - instead, use the helper functions provided in [[Arm controls]].
 
-You can fine-tune many of the PID parameters of the ball joint through the inspector - check inspector tooltips and related script file for further instructions.
+If arm movement seems too fast or jerky, you can fine-tune many of the PID parameters of the ball joint through the inspector - check inspector tooltips and related script file for further instructions.
