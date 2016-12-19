@@ -10,7 +10,7 @@ Example of loading battery:
 ```csharp
 public class MyScript : MonoBehaviour
 {
-    // Drag the movement controls onto the script through the inspector
+    // Drag the routine onto the script through the inspector
     public LoadBattery loadBatteryRoutine;
 
     void FixedUpdate ()
