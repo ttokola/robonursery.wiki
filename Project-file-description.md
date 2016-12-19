@@ -14,7 +14,7 @@ Rest of the files in the root directory are files internal to Unity, with the ex
 Further, the Assets directory contains the following subdirectories:
 * **Audio**
     * Contains the necessary audio files used in the project
-* **Editor**
+* **Editor, Standard assets**
     * Files internal to Unity
 * **Fonts**
     * Various fonts usable within the project
