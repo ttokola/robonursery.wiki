@@ -1,6 +1,7 @@
 *This page will very broadly describe robot action sequencing, see [sequence root directory](../blob/master/Assets/Scripts/Bot/SequenceExamples) for in-depth usage examples and template.*
 
 Workflow of actually controlling the robots consists mainly of these phases
+
 1. Open the project, load the default scene (named versio0001 currently)
 2. Duplicate the scene
 3. Import or remove any prefabs and assets into the scene
