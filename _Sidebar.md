@@ -3,7 +3,7 @@
 3. Usage
     1. [[Project file description]]
     2. [[Robot control]]
-        1. Control scripts
+        1. Control functions
             * [[Movement controls]]
             * [[Arm controls]]
             * [[Ball joint]]
