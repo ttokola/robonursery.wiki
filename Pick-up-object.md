@@ -26,8 +26,10 @@ public class MyScript : MonoBehaviour
             {
                 state = 1;
             }
+            break;
         case 1:
             pickupRoutine.Drop();
+            break;
         }
     }
 }
