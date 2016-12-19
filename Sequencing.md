@@ -1,1 +1,1 @@
-This page will very broadly describe robot action sequencing, see 
+This page will very broadly describe robot action sequencing, see [sequence root directory](../blob/master/Assets/Scripts/Bot/SequenceExamples) for in-depth usage examples and template.
