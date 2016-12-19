@@ -1,5 +1,6 @@
 Related scripts:
 [FaceControls.cs](../blob/master/Assets/Scripts/Bot/FaceControls.cs)
+
 [HeadTracking.cs](../blob/master/Assets/Scripts/Bot/HeadTracking.cs)
 
 Face controls are used to change the mouth expression of the robot, and the angle of the eyebrows of the robot. The mouth expressions are implemented using textures, so additional textures have to be created for new expressions.
