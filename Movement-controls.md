@@ -5,6 +5,7 @@ Movement controls are the basic controls used to move the robot around the envir
 Example of driving towards the position x=5, y=0 (ignored), z=6:
 ```csharp
 public class MyScript : MonoBehaviour
+{
     // Drag the movement controls onto the script through the inspector
     public MovementControls movementControls;
 
@@ -12,6 +13,7 @@ public class MyScript : MonoBehaviour
     {
         movementControls.DriveTo(new Vector3(5, 0, 6));
     }
+}
 ```
 
 Movement is incremental - it has to be called continuously in each FixedUpdate.
