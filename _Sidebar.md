@@ -1,7 +1,7 @@
 1. [[Project description]]
 2. [[Installation]]
 3. Usage
-    1. [[Robot properties]]
+    1. [[Project file description]]
     2. [[Robot control]]
         1. Control functions
             1. [[Movement controls]]
