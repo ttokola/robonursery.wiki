@@ -14,7 +14,6 @@
             * [[Load battery]]
             * [[Pick up object]]
     3. [[Sequencing robot actions|Sequencing]]
-    4. [[Environment]]
 4. Extending the project
     1. Adding new assets
         1. [[Importing models from Blender]]
