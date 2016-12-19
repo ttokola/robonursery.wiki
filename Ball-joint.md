@@ -1,4 +1,4 @@
-Related script: [MovementControls.cs](../blob/master/Assets/Scripts/Bot/BallJoint.cs)
+Related script: [BallJoint.cs](../blob/master/Assets/Scripts/Bot/BallJoint.cs)
 
 Ball joint is an implementation of arm movement using a [PID controller](https://en.wikipedia.org/wiki/PID_controller) to control the vertical and horizontal angles of the arm. The ball joint script itself has to be attached to the gameobject containing the rigidbody for the arm part to which we want to attach the ball joint. For the robots, the ball joints are attached to the upper- and lower arms.
 
