@@ -8,3 +8,5 @@ The bots have audio sources in the following components:
 
 ###LWheelHitBox & RWheelHitBox
 * Engine Sound. Played continuously by the WheelRotator script when the respective wheel is being used.
+
+New sound effects can be created by adding an Audio Source component to a Game Object and dragging an audio file to the Audio Source in the editor. The Audio Source can then be accessed by scripts the same way as other components.
