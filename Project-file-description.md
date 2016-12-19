@@ -1,5 +1,7 @@
 This page broadly describes the file and directory structure of the project.
 
+Understanding the following file descriptions requires knowledge of basic Unity and 3d-modeling concepts, such as materials, scripts and textures.
+
 The root directory contains the following directories:
 
 * **Assets**  
@@ -18,3 +20,5 @@ Further, the Assets directory contains the following subdirectories:
     * Various fonts usable within the project
 * **Models**  
 Contains all the character and environment models used in the project. Currently, Blender is used for model creation.
+    * **Materials**  
+Contains the **Unity** materials used within the project. A Unity material will always be automatically generated when importing a Blender file, if such material does not already exist.
