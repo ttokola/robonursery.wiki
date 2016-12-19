@@ -1,0 +1,1 @@
+Recommended way to add simple models such as balls and cubes is to add them straight through Unity. You can still recolor and texture your models, but any further mesh deformations has to be done in Blender or other proper 3d modeling software.
