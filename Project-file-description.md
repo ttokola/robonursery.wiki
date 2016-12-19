@@ -16,5 +16,5 @@ Further, the Assets directory contains the following subdirectories:
     * Files internal to Unity
 * **Fonts**
     * Various fonts usable within the project
-* **Models  **
+* **Models**  
 All the character and environment models used in the project. Currently, Blender is used for model creation.
