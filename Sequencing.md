@@ -2,11 +2,11 @@
 
 Workflow of actually controlling the robots consists mainly of these phases:
 
-1. Open the project, load the default scene (named versio0001 currently)
-2. Duplicate the scene
-3. Import or remove any prefabs and assets into the scene
-4. If you are using prefab robots, check their scripts and parameters to be to your liking
-5. Create a new script for a sequence (or use the template mentioned at the top of this page)
-6. In your sequence script, declare any control functions, routines, and other public variables you need for your sequence, and drag the corresponding scripts and assets into the sequence script through the Unity inspector. You may also use GetComponent<foo> () etc. if you are comfortable with Unity
+1. Open the project, load the default scene (named versio0001 currently).
+2. Duplicate the scene.
+3. Import or remove any prefabs and assets into the scene.
+4. If you are using prefab robots, check their scripts and parameters to be to your liking.
+5. Create a new script for your sequence (or copy the template mentioned at the top of this page).
+6. In your sequence script, declare any control functions, routines, and other public variables you need for your sequence, and drag the corresponding scripts and assets into the sequence script through the Unity inspector. You may also use GetComponent<foo> () etc. if you are comfortable with Unity.
 7. Sequence the required actions with any method you are comfortable with. Current sequence examples are implemented with a state machine.
-8. Run the simulation
+8. Run the simulation.
