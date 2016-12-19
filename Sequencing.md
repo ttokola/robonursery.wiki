@@ -1,3 +1,1 @@
-1. With state machine
-2. Niko's idea
-3. ???
+This page will very broadly describe robot action sequencing, see 
