@@ -1,6 +1,6 @@
 Related script: [ArmControls.cs](../blob/master/Assets/Scripts/Bot/ArmControls.cs)
 
-Arm controls are used to move the arms towards a given angle. A ball joint is used to move each part of the arm - and for each ball joint, horizontal and vertical angles can be set. Implementation of the BallJoint is found in [BallJoint.cs](../blob/master/Assets/Scripts/Bot/BallJoint.cs), but understanding it is not necessary for arm control.
+Arm controls are used to move the arms towards a given angle. A ball joint is used to move each part of the arm - and for each ball joint, horizontal and vertical angles can be set. Description of the balljoint is found in [[Ball joint]].
 
 Currently, arms can be only moved towards a static angle, but you can sequence multiple arm movements to achieve expressions such as waving.
 
