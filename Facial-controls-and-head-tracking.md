@@ -1,5 +1,4 @@
-Related scripts:
-
+Related scripts:  
 [FaceControls.cs](../blob/master/Assets/Scripts/Bot/FaceControls.cs)  
 [HeadTracking.cs](../blob/master/Assets/Scripts/Bot/HeadTracking.cs)
 
