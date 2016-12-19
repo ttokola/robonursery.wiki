@@ -9,4 +9,4 @@ Workflow of actually controlling the robots consists mainly of these phases:
 5. Create a new script for a sequence (or use the template mentioned at the top of this page)
 6. In your sequence script, declare any control functions, routines, and other public variables you need for your sequence, and drag the corresponding scripts and assets into the sequence script through the Unity inspector. You may also use GetComponent<foo> () etc. if you are comfortable with Unity
 7. Sequence the required actions with any method you are comfortable with. Current sequence examples are implemented with a state machine.
-8. Run the simulation and hope for the best
+8. Run the simulation
