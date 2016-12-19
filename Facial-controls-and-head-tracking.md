@@ -8,7 +8,7 @@ Eyebrow angles are changed simply by rotating the eyebrows around their z-axes.
 
 Head can be tracked towards a transform by changing the target of the head tracking script. The maximum vertical and horizontal angle of the head can be limited via the public variables of the script, visible from the inspector.
 
-Facial expressions and head tracking are permant, i.e. it is sufficient to call them once through FixedUpdate() per facial expression/head tracking target.
+Facial expressions and head tracking are permant, i.e. it is sufficient to call them once through Start() or FixedUpdate().
 
 Example changing expression and setting head tracking:
 ```csharp
