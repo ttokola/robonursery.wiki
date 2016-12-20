@@ -2,7 +2,8 @@
 2. [[Installation]]
 3. Usage
     1. [[Project file description]]
-    2. [[Robot control]]
+    2. [[Camera]]
+    3. [[Robot control]]
         1. Control functions
             * [[Movement controls]]
             * [[Arm controls]]
@@ -13,7 +14,7 @@
             * [[Fall and Rise]]
             * [[Load battery]]
             * [[Pick up object]]
-    3. [[Sequencing robot actions|Sequencing]]
+    4. [[Sequencing robot actions|Sequencing]]
 4. Extending the project
     1. Adding new assets
         * [[Importing models from Blender]]
