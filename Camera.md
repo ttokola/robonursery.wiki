@@ -1,0 +1,1 @@
+The project provides two cameras, one moveable, and one from isometric view. Movable camera is set to Display 1 in the Unity game view, and the isometric camera to Display 2.
