@@ -1,4 +1,5 @@
 1. [[Project description]]
+    1. [[Contributors and subprojects]]
 2. [[Installation]]
 3. Usage
     1. [[Project file description]]
