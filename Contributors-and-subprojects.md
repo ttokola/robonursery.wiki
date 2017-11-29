@@ -10,7 +10,7 @@ _The first group working on the robonursery environment created the first draft 
 _The first version for accessing SUT robot from outside the Unity environment to control motors and access various sensors_
 * Miika Moilanen (@miikargh)
 
-## Robot vision and gaze focus (2017) - IN PROGRESS
+## Robot vision and gaze focus (2017) - HALTED?
 _How to implement the eyes(cameras) of the robots with focus, visible also to outside actors, and how to determine where the robot gaze is centered on._
 * Kimmo Penttinen (@kpenttin)
 
