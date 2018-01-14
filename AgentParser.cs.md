@@ -24,6 +24,7 @@ There are several virtual functions that are intended to be overridden in the in
 `public virtual void SphereColliderSettings(GameObject gameobject)`
 
 `public virtual void CapsuleColliderSettings(GameObject gameobject)`
+
 Following functions define how “Auto Set Action Indices” and “Auto Set Dimension” multipliers flags work.  
 
 ` public virtual void AddTorqueMultipliers(Component component)`
