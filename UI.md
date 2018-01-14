@@ -11,13 +11,19 @@ _**Flags:**_
 **Add colliders:** Adds colliders to all objects that are set movable. Note that if you execute the script with Link flag on and attempt to link an object to another object that does not have a collider, the script will still add a collider to the connecting object with or without this flag 
  
 **Link:** If object has a “Connect joint to” parameter other than “None”, The script connects that object to its chosen destination with its chosen joint type.
+
 **Auto set Action_Indices**: Sets movable object’s action indices according to its dimension multipliers. Acton’s index start from zero and goes up until all parts are covered. Note that this does not check the system’s action size and can go higher than that. The system’s action size in ML-Agents brain should be set to match actsize manually. Actsize is updated in play mode and visible in the inspector.   
 
 **Auto set Multipliers**: Set movable object’s dimension multipliers according to its action indices. It sets the value from “add torque modifier” or “add relative torque modifier” (depending on which motor is in use) to dimension multiplier field which corresponding action index value is zero or higher
+
 **Note** When both “auto set Action_indices” and “auto set dimension multipliers” are active the script will set both action and dimension multipliers to preset values. These values can be changed by modifying AgentParser’s AddTorqueAction_Indices, AddTorqueMultipliers, JointMultipliers and JointAction_Indices functions. These functions are virtual se they can be modified in the inheriting class (AgentProto in our example).
+
 _**Components**_
+
 **Size:** Size of the component list. This values is not intended to be modified and is only visible due to the way Unity shows lists.
-Elements:
+
+_**Elements:**_
+
 **Part Name**: Name of the gameobject this component corresponds to
 
 **Game Object:** Link to the GameObject
