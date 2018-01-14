@@ -6,6 +6,6 @@ In spawn point configuration there is possible to define spawn radius and spawn 
 
 Calling spawn point script returns non-occupied spawn location and if there is no good location to spawn, it returns infinity negative Vector3
 
-´´´csharp
+```csharp
 Vector3 spawnPos = GameObject.Find("Spawn_Livingroom").GetComponent<GetSpawnPoint>().getSpawnPoint();
-´´´
+```
