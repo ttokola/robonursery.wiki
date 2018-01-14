@@ -1,0 +1,1 @@
+Installation: Please refer to https://github.com/Unity-Technologies/ml-agents/blob/master/docs/Making-a-new-Unity-Environment.md for the latest instructions. AgentParser has been developed and tested with ML-Agents 1.2.
