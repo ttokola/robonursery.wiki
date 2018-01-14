@@ -9,7 +9,8 @@ Below some important functions within the AgentParser. See code comments for mor
 There are several virtual functions that are intended to be overridden in the inheriting class, check the code for examples.All virtual functions are located at the end of AgentParser.cs
 
 `public virtual Component InitializationSettings(Component component)` Used for defining configurations in the AgentParser’s initialization in code instead of clicking with mouse in inspector.
-	Following virtual functions are intended for changing their respected components parameters. These functions are executed right after their respected component is added to the GameObject
+	
+Following virtual functions are intended for changing their respected components parameters. These functions are executed right after their respected component is added to the GameObject
 
 `public virtual void ConfigurableJointSettings(Component component, ConfigurableJoint joint) `
 
