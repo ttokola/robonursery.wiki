@@ -1,0 +1,1 @@
+Todo: Add clap hands script information
