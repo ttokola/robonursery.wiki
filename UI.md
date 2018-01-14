@@ -1,3 +1,4 @@
+![](https://github.com/ttokola/robonursery/blob/master/Assets/img/proto.JPG)
 **Config name**
 When the “Export config” function is executed from the context menu the script generates a configuration file. This field determines the name of this file. 
 
