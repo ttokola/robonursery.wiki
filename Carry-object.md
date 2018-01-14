@@ -1,1 +1,1 @@
-Todo: Add carry object script information
+ThrowObject 
