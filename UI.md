@@ -2,9 +2,7 @@
 When the “Export config” function is executed from the context menu the script generates a configuration file. This field determines the name of this file. 
 **AddRelativeTorque/AddTorque multiplier**
 When the script is executed with the Auto Set Dimension Multipliers flag these are the values that are set to each movable component’s active movement dimension multiplier. 
-Flags:
-***
-
+_**Flags:**_
 **Run:** Script is executed during play. Changes the script makes are only active during play. Other way to execute the script is to execute it from the context menu. Then all the changes are done in inspector. Note that script never removes any of the additions it makes. If you add a parameter to a wrong component with the context menu executing you have to manually remove them.
 **Add colliders:** Adds colliders to all objects that are set movable. Note that if you execute the script with Link flag on and attempt to link an object to another object that does not have a collider, the script will still add a collider to the connecting object with or without this flag 
  
@@ -12,9 +10,7 @@ Flags:
 **Auto set Action_Indices**: Sets movable object’s action indices according to its dimension multipliers. Acton’s index start from zero and goes up until all parts are covered. Note that this does not check the system’s action size and can go higher than that. The system’s action size in ML-Agents brain should be set to match actsize manually. Actsize is updated in play mode and visible in the inspector.   
 **Auto set Multipliers**: Set movable object’s dimension multipliers according to its action indices. It sets the value from “add torque modifier” or “add relative torque modifier” (depending on which motor is in use) to dimension multiplier field which corresponding action index value is zero or higher
 **Note** When both “auto set Action_indices” and “auto set dimension multipliers” are active the script will set both action and dimension multipliers to preset values. These values can be changed by modifying AgentParser’s AddTorqueAction_Indices, AddTorqueMultipliers, JointMultipliers and JointAction_Indices functions. These functions are virtual se they can be modified in the inheriting class (AgentProto in our example).
-Components
-***
-
+_**Components**_
 **Size:** Size of the component list. This values is not intended to be modified and is only visible due to the way Unity shows lists.
 Elements:
 **Part Name**: Name of the gameobject this component corresponds to
