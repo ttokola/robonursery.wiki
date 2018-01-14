@@ -14,12 +14,18 @@ _**Components**_
 **Size:** Size of the component list. This values is not intended to be modified and is only visible due to the way Unity shows lists.
 Elements:
 **Part Name**: Name of the gameobject this component corresponds to
+
 **Game Object:** Link to the GameObject
+
 **Movable**: Sets the component movable. 
+
 **Motor:** The way object is moved if it is set to movable
+
 **Connect joint to:** When the AgentParser is executed with “Link” flag, this determines where the object will be connected to.
+
 **Joint Type:** If ConnectJointTo is not “None” and script is executed with the “Link” flag this is the type of Unity joint that is used to connect the object to its destination
 Collider: Type of collider that the script adds to this object if it is executed with the “Add Colliders” flag. Note that colliders are only added to objects that are movable or are being linked to something. Also during linking object to each other, both objects must have a collider. Script will set a collider to the destination object even if this variable is “None” or the “Add colliders” flag is not active.
+
 **Dimension Multipliers and Action Indices:** These variables are in form of Vector3(X,Y,Z).The way AI’s inputs are received in the Unity is via a list of floats, more specifically float act[]. These values are linked to robot’s parts with the action indices variable. Values in action indices correspond to index in AI’s input list. Moving the objects is configured so that each of the AI’s inputs are made to correspond to a movement in certain dimension. When AI’s inputs are input to the motor function they are also multiplied by dimension multiplier value. This way user can give weights to different dimensions of movement. 
 Concept is easier to understand with an example: By setting component’s action index values to Vector3(0, -1, 1) we set so that when the AI gives its input list, that list’s value act[0] is the force that we add to a component’s X-dimensional movement. With the same logic the component’s Z-dimensional movement is taken from list value act[1]. In this example Y-dimensional movement is not activated due to the value being less than zero and AI’s input list only containing positive indices. 
 Before these values are given to the motor function they are multiplied with the value given in dimension multipliers vector. Action indice vectors X-component is multiplied by dimension multipliers vectors X-component etc.
