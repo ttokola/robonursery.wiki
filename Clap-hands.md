@@ -13,7 +13,7 @@ Script can be started calling setTask-function. In this function target transfor
 ```csharp
 public class exampleScript : MonoBehaviour {
     public GameObject nannybot;
-
+    public Transform targettransform;
 	void Test () {
 		ClapHands ch = nannybot.GetComponent<ClapHands>();
 
