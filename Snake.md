@@ -1,0 +1,2 @@
+Snake is a custom built 3D model specifically for this project. This model is also built to work with AgentParser, so the parent-child structure is already set while creating the model in Blender. From head to tail, each body part is set to be child of the previous. Again, see “Limitations and notes” for explanation.
+Please note this model as well needs a rotation fix in Blender order for the coordinate system to match Unitys. See “Importing Models from Blender” for instructions.
