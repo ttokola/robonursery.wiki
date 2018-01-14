@@ -1,9 +1,12 @@
 **Config name**
 When the “Export config” function is executed from the context menu the script generates a configuration file. This field determines the name of this file. 
+
 **AddRelativeTorque/AddTorque multiplier**
 When the script is executed with the Auto Set Dimension Multipliers flag these are the values that are set to each movable component’s active movement dimension multiplier. 
+
 _**Flags:**_
 **Run:** Script is executed during play. Changes the script makes are only active during play. Other way to execute the script is to execute it from the context menu. Then all the changes are done in inspector. Note that script never removes any of the additions it makes. If you add a parameter to a wrong component with the context menu executing you have to manually remove them.
+
 **Add colliders:** Adds colliders to all objects that are set movable. Note that if you execute the script with Link flag on and attempt to link an object to another object that does not have a collider, the script will still add a collider to the connecting object with or without this flag 
  
 **Link:** If object has a “Connect joint to” parameter other than “None”, The script connects that object to its chosen destination with its chosen joint type.
