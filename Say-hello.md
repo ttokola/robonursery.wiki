@@ -1,7 +1,7 @@
 TODO: Add referred script
 
 SayHello script performs next action:
-1. ...
+1. Turn to target
 2. ...
 
 SayHello script must be attached to nannybot or lilbot game object.
