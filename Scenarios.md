@@ -1,0 +1,5 @@
+Scenarios are like instructions for the skills. After having enough successful skills, robot can 'upgrade' its skills to the next level. In the next level, robot has new routines to complete and with having done them successfully, it gains more points and gets more difficult routines every day.
+
+With the completed routines robot gets more days to live and develop its skills. Points are calculated from the completed scenarios, and if the AI algorithm can't learn anything new in certain time period, it 'dies' and system starts over. This is how the tester can notice how good the algorithm is and where is the point when it can not progress anymore.
+
+More examples can be seen under of the title ”Scenario diagram”. Those scenario examples are to show what actors could do and how the environment can be used and changed with them.
