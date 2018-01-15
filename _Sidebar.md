@@ -22,6 +22,8 @@
     4. [[Sequencing robot actions|Sequencing]]
     5. [[Environment scripts]]
         1. [[Spawn point]]
+    6. [[Scenarios]]
+        1. [[Scenario diagram]]
 4. Extending the project
     1. Adding new assets
         * [[Importing models from Blender]]
