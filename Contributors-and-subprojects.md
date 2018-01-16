@@ -14,13 +14,13 @@ _The first version for accessing SUT robot from outside the Unity environment to
 _How to implement the eyes(cameras) of the robots with focus, visible also to outside actors, and how to determine where the robot gaze is centered on._
 * Kimmo Penttinen (@kpenttin)
 
-## Robonursery API version 2 (2017) - IN PROGRESS
+## Robonursery API version 2 (2017)
 _Next step in the robonursery API development, implementing actual demonstrations of AI control and human control interfaces_
 * Otso Suvilehto (@osuvileh)
 * Aku Haataja (@akhaataj)
 * Ville Kemppainen (@VilleKemp)
 
-## Robonursery environment, version 2 (2017) - IN PROGRESS
+## Robonursery environment, version 2 (2017)
 _Next step in the robonursery environment development, with focus yet to be defined!_
 * Jukka Pajukangas (@jpajukan)
 * Aliina Ojala (@aliiina)
