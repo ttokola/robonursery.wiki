@@ -1,0 +1,1 @@
+Please join us at [the robonursery Slack channel](https://robonursery.slack.com/)
